@@ -6,13 +6,13 @@
     <description>Updates for Natcho.</description>
     <language>en</language>
     <item>
-      <title>Natcho 0.1.2</title>
-      <pubDate>Thu, 18 Jun 2026 22:44:48 +0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <title>Natcho 0.2.0</title>
+      <pubDate>Tue, 29 Sep 2026 07:49:15 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <link>https://alfital2.github.io/natcho-site/</link>
-      <enclosure url="https://github.com/alfital2/natcho-site/releases/download/v0.1.2/Natcho.zip" type="application/octet-stream" sparkle:edSignature="7lgz2f5ylEy2yV4/avCpmEO6Nfnlm0UTF8jv/ImD7DNX0Svl2gDU3HcgbzBh7RYIDM7jFAH/TrJbksX3mjonDQ==" length="1527088" />
+      <enclosure url="https://github.com/alfital2/natcho-site/releases/download/v0.2.0/Natcho.zip" type="application/octet-stream" sparkle:edSignature="6WjaRCVwuYhNz5lSxcXWpKB6uCk2yoO+VMRY3E/2QynH45tmzn2OglrlbfKZLeB5voWRSHslgGfkqqDTehRCDg==" length="1567094" />
     </item>
   </channel>
 </rss>
